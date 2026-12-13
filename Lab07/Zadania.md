@@ -1,4 +1,4 @@
-# Zadania lab 8
+# Zadania lab 7
 
 ## Zadanie 1
 
